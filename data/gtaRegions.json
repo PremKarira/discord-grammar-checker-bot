@@ -1,0 +1,822 @@
+[
+  {
+    "name": "Alamo Sea",
+    "codes": [
+      "ALAMO"
+    ],
+    "url": "https://i.ibb.co/1tsqnGLM/alamo-sea.jpg",
+    "x": 1025,
+    "y": 4063
+  },
+  {
+    "name": "Alta",
+    "codes": [
+      "ALTA"
+    ],
+    "url": "https://i.ibb.co/Fbmd7KBz/alta.jpg",
+    "x": 252,
+    "y": -320
+  },
+  {
+    "name": "Banham Canyon",
+    "codes": [
+      "BHAMCA"
+    ],
+    "url": "https://i.ibb.co/MDZvC1BW/banham-canyon.jpg",
+    "x": -2535,
+    "y": 954
+  },
+  {
+    "name": "Banham Canyon Dr",
+    "codes": [
+      "BANHAMCA"
+    ],
+    "url": "https://i.ibb.co/q3x9dQ8w/banham-canyon-dr.jpg",
+    "x": -2998,
+    "y": 1044
+  },
+  {
+    "name": "Banning",
+    "codes": [
+      "BANNING"
+    ],
+    "url": "https://i.ibb.co/8kWdMns/banning.jpg",
+    "x": 86,
+    "y": -2228
+  },
+  {
+    "name": "Baytree Canyon",
+    "codes": [
+      "BAYTRE"
+    ],
+    "url": "https://i.ibb.co/0VX19s4M/baytree-canyon.jpg",
+    "x": 295,
+    "y": 955
+  },
+  {
+    "name": "Bolingbroke Penitentiary",
+    "codes": [
+      "JAIL"
+    ],
+    "url": "https://i.ibb.co/HTgGy2Q1/bolingbroke-penitentiary.jpg",
+    "x": 1722,
+    "y": 2609
+  },
+  {
+    "name": "Braddock Pass",
+    "codes": [
+      "BRADP"
+    ],
+    "url": "https://i.ibb.co/bMwp069R/braddock-pass.jpg",
+    "x": 2292,
+    "y": 5842
+  },
+  {
+    "name": "Braddock Tunnel",
+    "codes": [
+      "BRADT"
+    ],
+    "url": "https://i.ibb.co/s7Z1YwP/braddock-tunnel.jpg",
+    "x": 2244,
+    "y": 5917
+  },
+  {
+    "name": "Burton",
+    "codes": [
+      "BURTON"
+    ],
+    "url": "https://i.ibb.co/ZRXwQBn5/burton.jpg",
+    "x": -294,
+    "y": -184
+  },
+  {
+    "name": "Calafia Bridge",
+    "codes": [
+      "CALAFB"
+    ],
+    "url": "https://i.ibb.co/3mT5wZ1L/calafia-bridge.jpg",
+    "x": -172,
+    "y": 4244
+  },
+  {
+    "name": "Cassidy Creek",
+    "codes": [
+      "CCREAK"
+    ],
+    "url": "https://i.ibb.co/rRDQGBJS/cassidy-creek.jpg",
+    "x": -936,
+    "y": 4397
+  },
+  {
+    "name": "Cayo Perico",
+    "codes": [
+      "ISHEISTZONE"
+    ],
+    "url": "https://i.ibb.co/39Dmjdrp/cayo-perico.jpg",
+    "x": 4900,
+    "y": -5000
+  },
+  {
+    "name": "Chamberlain Hills",
+    "codes": [
+      "CHAMH"
+    ],
+    "url": "https://i.ibb.co/TD7zS1R4/chamberlain-hills.jpg",
+    "x": -178,
+    "y": -1590
+  },
+  {
+    "name": "Chiliad Mountain State Wilderness",
+    "codes": [
+      "CMSW"
+    ],
+    "url": "https://i.ibb.co/N2xfHjJv/chiliad-mountain-state-wilderness.jpg",
+    "x": -1077,
+    "y": 4909
+  },
+  {
+    "name": "Chumash",
+    "codes": [
+      "CHU"
+    ],
+    "url": "https://i.ibb.co/gZLD903m/chumash.jpg",
+    "x": -3127,
+    "y": 1193
+  },
+  {
+    "name": "Cypress Flats",
+    "codes": [
+      "CYPRE"
+    ],
+    "url": "https://i.ibb.co/0jr136rz/cypress-flats.jpg",
+    "x": 779,
+    "y": -2257
+  },
+  {
+    "name": "Davis",
+    "codes": [
+      "DAVIS"
+    ],
+    "url": "https://i.ibb.co/r229tXb5/davis.jpg",
+    "x": 110,
+    "y": -1746
+  },
+  {
+    "name": "Davis Quartz",
+    "codes": [
+      "ZQ_UAR"
+    ],
+    "url": "https://i.ibb.co/zTGqbFTd/davis-quartz.jpg",
+    "x": 2876,
+    "y": 2723
+  },
+  {
+    "name": "Del Perro",
+    "codes": [
+      "DELPE"
+    ],
+    "url": "https://i.ibb.co/23bZ7Q3V/del-perro.jpg",
+    "x": -1514,
+    "y": -629
+  },
+  {
+    "name": "Del Perro Beach",
+    "codes": [
+      "DELBE"
+    ],
+    "url": "https://i.ibb.co/sdm5bjgc/del-perro-beach.jpg",
+    "x": -1684,
+    "y": -946
+  },
+  {
+    "name": "Downtown",
+    "codes": [
+      "DOWNT"
+    ],
+    "url": "https://i.ibb.co/G4rjX4rZ/downtown.jpg",
+    "x": -55,
+    "y": -569
+  },
+  {
+    "name": "Downtown Vinewood",
+    "codes": [
+      "DTVINE"
+    ],
+    "url": "https://i.ibb.co/WWHpfCsw/downtown-vinewood.jpg",
+    "x": 371,
+    "y": 214
+  },
+  {
+    "name": "East Vinewood",
+    "codes": [
+      "EAST_V"
+    ],
+    "url": "https://i.ibb.co/C5N5rhFH/east-vinewood.jpg",
+    "x": 888,
+    "y": -251
+  },
+  {
+    "name": "El Burro Heights",
+    "codes": [
+      "EBURO"
+    ],
+    "url": "https://i.ibb.co/r2xHCVXz/el-burro-heights.jpg",
+    "x": 1488,
+    "y": -1921
+  },
+  {
+    "name": "El Gordo Lighthouse",
+    "codes": [
+      "ELGORL"
+    ],
+    "url": "https://i.ibb.co/r2rFTMd4/el-gordo-lighthouse.jpg",
+    "x": 3452,
+    "y": 5171
+  },
+  {
+    "name": "Elysian Island",
+    "codes": [
+      "ELYSIAN"
+    ],
+    "url": "https://i.ibb.co/Wv0pX2T2/elysian-island.jpg",
+    "x": 142,
+    "y": -2798
+  },
+  {
+    "name": "Fort Zancudo",
+    "codes": [
+      "ARMYB"
+    ],
+    "url": "https://i.ibb.co/F4gd70HF/fort-zancudo.jpg",
+    "x": -2060,
+    "y": 3106
+  },
+  {
+    "name": "Galilee",
+    "codes": [
+      "GALFISH"
+    ],
+    "url": "https://i.ibb.co/HT8kyjM8/galilee.jpg",
+    "x": 1333,
+    "y": 4346
+  },
+  {
+    "name": "Galileo Observatory",
+    "codes": [
+      "OBSERV"
+    ],
+    "url": "https://i.ibb.co/rKL92mSY/galileo-observatory.jpg",
+    "x": -442,
+    "y": 1147
+  },
+  {
+    "name": "Galileo Park",
+    "codes": [
+      "GALLI"
+    ],
+    "url": "https://i.ibb.co/cKtjqNkf/galileo-park.jpg",
+    "x": 637,
+    "y": 1271
+  },
+  {
+    "name": "Grand Senora Desert",
+    "codes": [
+      "DESRT"
+    ],
+    "url": "https://i.ibb.co/9HbsTH5X/grand-senora-desert.jpg",
+    "x": 1166,
+    "y": 2595
+  },
+  {
+    "name": "Grapeseed",
+    "codes": [
+      "GRAPES"
+    ],
+    "url": "https://i.ibb.co/Pvj825SF/grapeseed.jpg",
+    "x": 2171,
+    "y": 4790
+  },
+  {
+    "name": "Great Chaparral",
+    "codes": [
+      "GREATC"
+    ],
+    "url": "https://i.ibb.co/GQcJWZ7D/great-chaparral.jpg",
+    "x": -656,
+    "y": 2246
+  },
+  {
+    "name": "GWC and Golfing Society",
+    "codes": [
+      "GOLF"
+    ],
+    "url": "https://i.ibb.co/797Cr19/gwc-and-golfing-society.jpg",
+    "x": -1236,
+    "y": 181
+  },
+  {
+    "name": "Harmony",
+    "codes": [
+      "HARMO"
+    ],
+    "url": "https://i.ibb.co/4gRtd6tY/harmony.jpg",
+    "x": 422,
+    "y": 2644
+  },
+  {
+    "name": "Hawick",
+    "codes": [
+      "HAWICK"
+    ],
+    "url": "https://i.ibb.co/84rHj2kv/hawick.jpg",
+    "x": 322,
+    "y": -111
+  },
+  {
+    "name": "Humane Labs and Research",
+    "codes": [
+      "HUMLAB"
+    ],
+    "url": "https://i.ibb.co/5hXrTkZT/humane-labs-and-research.jpg",
+    "x": 3525,
+    "y": 3710
+  },
+  {
+    "name": "La Mesa",
+    "codes": [
+      "LMESA"
+    ],
+    "url": "https://i.ibb.co/6fLwPzT/la-mesa.jpg",
+    "x": 764,
+    "y": -1199
+  },
+  {
+    "name": "La Puerta",
+    "codes": [
+      "DELSOL",
+      "LOSPUER"
+    ],
+    "url": "https://i.ibb.co/WvbRP8C0/la-puerta.jpg",
+    "x": -734,
+    "y": -1632
+  },
+  {
+    "name": "Lago Zancudo",
+    "codes": [
+      "LAGO"
+    ],
+    "url": "https://i.ibb.co/QvNyvWNF/lago-zancudo.jpg",
+    "x": -2390,
+    "y": 2619
+  },
+  {
+    "name": "Land Act Dam",
+    "codes": [
+      "LDAM"
+    ],
+    "url": "https://i.ibb.co/CpqcDT0Q/land-act-dam.jpg",
+    "x": 1661,
+    "y": -11
+  },
+  {
+    "name": "Land Act Reservoir",
+    "codes": [
+      "LACT"
+    ],
+    "url": "https://i.ibb.co/Zz3sWQt2/land-act-reservoir.jpg",
+    "x": 1889,
+    "y": 189
+  },
+  {
+    "name": "Legion Square",
+    "codes": [
+      "LEGSQU"
+    ],
+    "url": "https://i.ibb.co/Q79V08tT/legion-square.jpg",
+    "x": 195,
+    "y": -926
+  },
+  {
+    "name": "Little Seoul",
+    "codes": [
+      "KOREAT"
+    ],
+    "url": "https://i.ibb.co/vx1xDKzV/little-seoul.jpg",
+    "x": -652,
+    "y": -835
+  },
+  {
+    "name": "Los Santos International Airport",
+    "codes": [
+      "AIRP"
+    ],
+    "url": "https://i.ibb.co/Y7wvzLrZ/los-santos-international-airport.jpg",
+    "x": -1196,
+    "y": -2767
+  },
+  {
+    "name": "Maze Bank Arena",
+    "codes": [
+      "STAD"
+    ],
+    "url": "https://i.ibb.co/9ksgqpgR/maze-bank-arena.jpg",
+    "x": -295,
+    "y": -1959
+  },
+  {
+    "name": "Mirror Park",
+    "codes": [
+      "MIRR"
+    ],
+    "url": "https://i.ibb.co/dwmFsdRf/mirror-park.jpg",
+    "x": 1095,
+    "y": -545
+  },
+  {
+    "name": "Mission Row",
+    "codes": [
+      "SKID"
+    ],
+    "url": "https://i.ibb.co/7xTZSH6r/mission-row.jpg",
+    "x": 362,
+    "y": -1021
+  },
+  {
+    "name": "Morningwood",
+    "codes": [
+      "MORN"
+    ],
+    "url": "https://i.ibb.co/xqzkvpY7/morningwood.jpg",
+    "x": -1473,
+    "y": -253
+  },
+  {
+    "name": "Mount Chiliad",
+    "codes": [
+      "MTCHIL"
+    ],
+    "url": "https://i.ibb.co/N2JqzLgp/mount-chiliad.jpg",
+    "x": 897,
+    "y": 5450
+  },
+  {
+    "name": "Mount Gordo",
+    "codes": [
+      "MTGORDO"
+    ],
+    "url": "https://i.ibb.co/cWf3cJN/mount-gordo.jpg",
+    "x": 2693,
+    "y": 5926
+  },
+  {
+    "name": "Mount Josiah",
+    "codes": [
+      "MTJOSE"
+    ],
+    "url": "https://i.ibb.co/wrjNxFv2/mount-josiah.jpg",
+    "x": -1077,
+    "y": 3567
+  },
+  {
+    "name": "Murrieta Heights",
+    "codes": [
+      "MURRI"
+    ],
+    "url": "https://i.ibb.co/LhSCsSxv/murrieta-heights.jpg",
+    "x": 1194,
+    "y": -1206
+  },
+  {
+    "name": "N.O.O.S.E",
+    "codes": [
+      "NOOSE"
+    ],
+    "url": "https://i.ibb.co/Vp20HfRs/n-o-o-s-e.jpg",
+    "x": 2515,
+    "y": -372
+  },
+  {
+    "name": "North Chumash",
+    "codes": [
+      "NCHU"
+    ],
+    "url": "https://i.ibb.co/TD5FVTQt/north-chumash.jpg",
+    "x": -2331,
+    "y": 4256
+  },
+  {
+    "name": "Pacific Bluffs",
+    "codes": [
+      "PBLUFF"
+    ],
+    "url": "https://i.ibb.co/G4Q7By8W/pacific-bluffs.jpg",
+    "x": -2316,
+    "y": -14
+  },
+  {
+    "name": "Pacific Ocean",
+    "codes": [
+      "OCEANA"
+    ],
+    "url": "https://i.ibb.co/N2TBV7t0/pacific-ocean.jpg",
+    "x": 267,
+    "y": 2080
+  },
+  {
+    "name": "Paleto Bay",
+    "codes": [
+      "PALETO"
+    ],
+    "url": "https://i.ibb.co/7FzjPHm/paleto-bay.jpg",
+    "x": -40,
+    "y": 6542
+  },
+  {
+    "name": "Paleto Cove",
+    "codes": [
+      "PALCOV"
+    ],
+    "url": "https://i.ibb.co/XhcY4n0/paleto-cove.jpg",
+    "x": -1692,
+    "y": 5520
+  },
+  {
+    "name": "Paleto Forest",
+    "codes": [
+      "PALFOR"
+    ],
+    "url": "https://i.ibb.co/svdqPmTB/paleto-forest.jpg",
+    "x": -539,
+    "y": 5733
+  },
+  {
+    "name": "Palmer-Taylor Power Station",
+    "codes": [
+      "PALMPOW"
+    ],
+    "url": "https://i.ibb.co/R4JXZxYy/palmer-taylor-power-station.jpg",
+    "x": 2731,
+    "y": 1521
+  },
+  {
+    "name": "Palomino Highlands",
+    "codes": [
+      "PALHIGH"
+    ],
+    "url": "https://i.ibb.co/T3pwRvr/palomino-highlands.jpg",
+    "x": 2211,
+    "y": -1325
+  },
+  {
+    "name": "Pillbox Hill",
+    "codes": [
+      "PBOX"
+    ],
+    "url": "https://i.ibb.co/9HWkCxVT/pillbox-hill.jpg",
+    "x": -57,
+    "y": -857
+  },
+  {
+    "name": "Port of South Los Santos",
+    "codes": [
+      "ZP_ORT"
+    ],
+    "url": "https://i.ibb.co/nMFFdwNr/port-of-south-los-santos.jpg",
+    "x": -160,
+    "y": -2144
+  },
+  {
+    "name": "Procopio Beach",
+    "codes": [
+      "PROCOB"
+    ],
+    "url": "https://i.ibb.co/qLY18Yhm/procopio-beach.jpg",
+    "x": 1065,
+    "y": 6630
+  },
+  {
+    "name": "Rancho",
+    "codes": [
+      "RANCHO"
+    ],
+    "url": "https://i.ibb.co/fGFHTbNd/rancho.jpg",
+    "x": 407,
+    "y": -1835
+  },
+  {
+    "name": "Raton Canyon",
+    "codes": [
+      "CANNY"
+    ],
+    "url": "https://i.ibb.co/WpRtNLn7/raton-canyon.jpg",
+    "x": -1276,
+    "y": 4286
+  },
+  {
+    "name": "Redwood Lights Track",
+    "codes": [
+      "RTRAK"
+    ],
+    "url": "https://i.ibb.co/Xx1q1fmv/redwood-lights-track.jpg",
+    "x": 1031,
+    "y": 2301
+  },
+  {
+    "name": "Richards Majestic",
+    "codes": [
+      "MOVIE"
+    ],
+    "url": "https://i.ibb.co/FknNFM7S/richards-majestic.jpg",
+    "x": -1170,
+    "y": -496
+  },
+  {
+    "name": "Richman",
+    "codes": [
+      "RICHM"
+    ],
+    "url": "https://i.ibb.co/Nh2LbY7/richman.jpg",
+    "x": -1677,
+    "y": 200
+  },
+  {
+    "name": "Richman Glen",
+    "codes": [
+      "RGLEN"
+    ],
+    "url": "https://i.ibb.co/YBtbgzjv/richman-glen.jpg",
+    "x": -1742,
+    "y": 974
+  },
+  {
+    "name": "Rockford Hills",
+    "codes": [
+      "ROCKF"
+    ],
+    "url": "https://i.ibb.co/mrMppjBW/rockford-hills.jpg",
+    "x": -874,
+    "y": -122
+  },
+  {
+    "name": "Ron Alternates Wind Farm",
+    "codes": [
+      "WINDF"
+    ],
+    "url": "https://i.ibb.co/ksqGhmCh/ron-alternates-wind-farm.jpg",
+    "x": 2437,
+    "y": 2001
+  },
+  {
+    "name": "San Chianski Mountain Range",
+    "codes": [
+      "SANCHIA"
+    ],
+    "url": "https://i.ibb.co/0VMd5X11/san-chianski-mountain-range.jpg",
+    "x": 3255,
+    "y": 3994
+  },
+  {
+    "name": "Sandy Shores",
+    "codes": [
+      "SANDY"
+    ],
+    "url": "https://i.ibb.co/CKSVnD6H/sandy-shores.jpg",
+    "x": 2070,
+    "y": 3696
+  },
+  {
+    "name": "Stab City",
+    "codes": [
+      "SLAB"
+    ],
+    "url": "https://i.ibb.co/0pJwPSxS/stab-city.jpg",
+    "x": 78,
+    "y": 3713
+  },
+  {
+    "name": "Strawberry",
+    "codes": [
+      "STRAW"
+    ],
+    "url": "https://i.ibb.co/s92LJhjP/strawberry.jpg",
+    "x": 41,
+    "y": -1328
+  },
+  {
+    "name": "Tataviam Mountains",
+    "codes": [
+      "TATAMO"
+    ],
+    "url": "https://i.ibb.co/6RK3ybnK/tataviam-mountains.jpg",
+    "x": 2100,
+    "y": 335
+  },
+  {
+    "name": "Terminal",
+    "codes": [
+      "TERMINA"
+    ],
+    "url": "https://i.ibb.co/Y7JrxWDs/terminal.jpg",
+    "x": 1025,
+    "y": -3062
+  },
+  {
+    "name": "Textile City",
+    "codes": [
+      "TEXTI"
+    ],
+    "url": "https://i.ibb.co/gZghx8cd/textile-city.jpg",
+    "x": 392,
+    "y": -723
+  },
+  {
+    "name": "Tongva Hills",
+    "codes": [
+      "TONGVAH"
+    ],
+    "url": "https://i.ibb.co/5V1SxrF/tongva-hills.jpg",
+    "x": -2223,
+    "y": 1863
+  },
+  {
+    "name": "Tongva Valley",
+    "codes": [
+      "TONGVAV"
+    ],
+    "url": "https://i.ibb.co/R4hZSTXC/tongva-valley.jpg",
+    "x": -1445,
+    "y": 1817
+  },
+  {
+    "name": "Vespucci",
+    "codes": [
+      "VESP"
+    ],
+    "url": "https://i.ibb.co/V0q4768Y/vespucci.jpg",
+    "x": -1264,
+    "y": -1276
+  },
+  {
+    "name": "Vespucci Beach",
+    "codes": [
+      "BEACH"
+    ],
+    "url": "https://i.ibb.co/Z1H86wP7/vespucci-beach.jpg",
+    "x": -1311,
+    "y": -1452
+  },
+  {
+    "name": "Vespucci Canals",
+    "codes": [
+      "VCANA"
+    ],
+    "url": "https://i.ibb.co/gZGpgtK6/vespucci-canals.jpg",
+    "x": -1059,
+    "y": -1029
+  },
+  {
+    "name": "Vinewood",
+    "codes": [
+      "VINE"
+    ],
+    "url": "https://i.ibb.co/h1RGXFG2/vinewood.jpg",
+    "x": 128,
+    "y": -479
+  },
+  {
+    "name": "Vinewood Hills",
+    "codes": [
+      "CHIL"
+    ],
+    "url": "https://i.ibb.co/qL9C0Js0/vinewood-hills.jpg",
+    "x": -4,
+    "y": 1006
+  },
+  {
+    "name": "Vinewood Racetrack",
+    "codes": [
+      "HORS"
+    ],
+    "url": "https://i.ibb.co/x82V9Pfy/vinewood-racetrack.jpg",
+    "x": 1147,
+    "y": 144
+  },
+  {
+    "name": "West Vinewood",
+    "codes": [
+      "WVINE"
+    ],
+    "url": "https://i.ibb.co/4Rjfjk6z/west-vinewood.jpg",
+    "x": -343,
+    "y": 225
+  },
+  {
+    "name": "Zancudo River",
+    "codes": [
+      "ZANCUDO"
+    ],
+    "url": "https://i.ibb.co/9kjyVTN8/zancudo-river.jpg",
+    "x": -377,
+    "y": 3055
+  }
+]

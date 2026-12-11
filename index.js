@@ -14,7 +14,10 @@ import { initDB, getBotStatus } from "./config/db.js";
 import { handleMessageCreate } from "./events/messageCreate.js";
 import { handleVoiceStateUpdate } from "./events/voiceJoinHandler.js";
 import { handlePresenceUpdate } from "./events/presenceUpdate.js";
-import { handleInteractionCreate } from "./events/interactionCreate.js";
+import {
+  handleInteractionCreate,
+  registerSlashCommands,
+} from "./events/interactionCreate.js";
 import { startN8nStatusMonitor } from "./utils/n8nStatus.js";
 import { setupVoiceOnReady } from "./utils/overwatchVC.js";
 import { EmbedBuilder } from "discord.js";
@@ -102,6 +105,7 @@ botStatus.forwardingEnabled = savedStatus.forwardingEnabled;
 client.once(Events.ClientReady, async () => {
   console.log(`✅ Logged in as ${client.user.tag}`);
   setMyProfileDiscordClient(client);
+  await registerSlashCommands(client);
   // startN8nStatusMonitor(client, isBotActive, botStatus);
   // await setupVoiceOnReady(client, "Client 1");
 

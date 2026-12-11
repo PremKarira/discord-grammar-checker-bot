@@ -19,7 +19,40 @@ for (const file of fs.readdirSync(commandsPath)) {
   commands[cmd.name] = cmd;
 }
 
+// Register (create or update) every loaded slash command with Discord.
+// Uses create() per command, so commands registered elsewhere are left alone.
+// integrationTypes [0, 1] = usable when the bot is in a server AND when a user
+// adds the app to "my apps"; contexts [0, 1, 2] = servers, bot DMs, other DMs.
+export async function registerSlashCommands(client) {
+  for (const cmd of Object.values(commands)) {
+    try {
+      await client.application.commands.create({
+        name: cmd.name,
+        description: cmd.description,
+        options: cmd.options || [],
+        integrationTypes: cmd.integrationTypes || [0, 1],
+        contexts: cmd.contexts || [0, 1, 2],
+      });
+      console.log(`✅ Slash command registered: /${cmd.name}`);
+    } catch (err) {
+      console.error(`Slash command register failed: /${cmd.name}`, err);
+    }
+  }
+}
+
 export async function handleInteractionCreate(interaction) {
+  if (interaction.isAutocomplete()) {
+    const command = commands[interaction.commandName];
+    if (command?.autocomplete) {
+      try {
+        await command.autocomplete(interaction);
+      } catch (err) {
+        console.error("Autocomplete Error:", err);
+      }
+    }
+    return;
+  }
+
   if (interaction.isButton()) {
     if (interaction.customId === "delete_message") {
       try {
